@@ -1,3 +1,9 @@
+lightdm (1.30.0-0deepin10) unstable; urgency=medium
+
+  * Bump version to 1.30.0-0deepin10
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:33:32 +0800
+
 lightdm (1.30.0-0deepin9) unstable; urgency=medium
 
   * feat: port V20 remote greeter login and single logon support to V25.
